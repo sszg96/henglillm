@@ -1,0 +1,5 @@
+langchain_core
+langchain-community
+fastapi
+uvicorn
+langchain-ollama
